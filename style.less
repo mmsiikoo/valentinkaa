@@ -1,0 +1,243 @@
+@bg-color: #FFEBF6;
+@main-pink: linear-gradient(to bottom, #E99FC5, #E60077);
+@envelope-top: #FFB2C8;
+@envelope-bottom: #D87692;
+@primary-pink: linear-gradient(to bottom, #E99FC5, #E60077);
+
+body {
+    background-color: @bg-color;
+    margin: 0;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 1440px;
+    height: 800px;
+    position: relative;
+    &.active { display: flex; justify-content: center; }
+}
+
+.envelope-base {
+    width: 350px;
+    height: 220px;
+    background: linear-gradient(to bottom, #FFB2C8, #D87692);
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 50px; 
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 350px;
+    height: 160px; 
+    background: linear-gradient(to top, #FFB2C8, #D87692);
+    clip-path: polygon(0 0, 100% 0, 50% 100%); 
+    border-radius: 20px 20px 0 0; 
+    
+    z-index: 1;
+}
+
+.mini-icon {
+    position: absolute;
+    top: 130px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 44px;
+    z-index: 3;
+}
+
+.top-heart {
+    width: 48px;  
+    height: 59px;
+    object-fit: contain;
+    margin-bottom: 20px; 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.love-label {
+    font-family: 'Lobster Two', cursive;
+    font-size: 30px;
+    color: white;
+    letter-spacing: 0.1em;
+    z-index: 2;
+    text-align: center;
+}
+
+.cat-gif {
+    width: 300px;
+    height: auto;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.main-circle {
+    width: 295px;
+    height: 295px;
+    background: #FFEBFB;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.glow-layer {
+    position: absolute;
+    width: 295px;
+    height: 295px;
+    background: #F9BDEE;
+    border-radius: 50%;
+    filter: blur(54px);
+}
+
+.btn-main {
+    background: @primary-pink;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    margin-top: 10px;
+    z-index: 10;
+}
+
+.btn-white {
+    background: white;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -100px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: floatUp linear forwards;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+.kitty-circle-wrapper {
+    position: relative;
+    width: 200px; 
+    height: 200px;
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glow-layer {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #F9BDEE; 
+    border-radius: 50%;
+    filter: blur(40px); 
+    z-index: 1; 
+}
+
+.main-circle {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background: #FFEBFB; 
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2; 
+}
+
+.kitty-gif {
+    width: 180px;
+    height: 180px;
+    z-index: 3; 
+    position: relative;
+}
+
+.inter-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: #444;
+}
+
+#page4 .btn-main {
+    width: 200px; 
+    height: 100;
+}
+
+#page5 {
+    .hearts-row {
+        display: flex;
+        justify-content: center;
+        gap: 40px; 
+        margin-bottom: 30px;
+
+        .final-heart {
+            width: 40px; 
+            height: 40px;
+        }
+    }
+
+    .final-box {
+        width: 926px; 
+        height: 157px;
+        background: #FFFFFF; 
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); 
+        box-sizing: border-box;
+
+        .inter-text {
+            font-family: 'Inter', sans-serif;
+            font-size: 24px; 
+            font-weight: 500; 
+            letter-spacing: 0.1em; 
+            color: #444444;
+            line-height: 1.4;
+            text-align: center;
+            margin: 0;
+        }
+    }
+}
+
+.comfortaa-text {
+    font-family: 'Comfortaa', cursive;
+    font-weight: 700;       
+    font-size: 36px;        
+    letter-spacing: 0.1em;   
+    color: #000000;        
+    text-align: center;
+    margin-bottom: 30px;   
+    line-height: 1.2;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine's Day</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Inter:wght@500&family=Lobster+Two:ital@1&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="hearts-bg"></div>
+
+    <main id="app">
+        <section id="page1" class="screen active">
+            <div class="envelope-base">
+                <div class="envelope-flap"></div>
+                <img src="assets/love_letter.svg" class="mini-icon">
+                <span class="love-label">love</span>
+            </div>
+            <p class="inter-text" style="font-size: 20px;">У мене для тебе листівочка..</p>
+            <button class="btn-main" onclick="nextPage(2)">Далі ›</button>
+        </section>
+
+        <section id="page2" class="screen">
+            <img src="assets/h2.png" class="top-heart">
+            <p class="inter-text" style="font-size: 20px;">Хочеш відкрити, мілашка? )))</p>
+            <div class="gif-container shadow-effect">
+                <img src="assets/cat.gif" class="cat-gif">
+            </div>
+            <div class="btn-row">
+                <button class="btn-main" onclick="nextPage(4)">Відкрити</button>
+                <button class="btn-white" onclick="nextPage(3)">Нєт</button>
+            </div>
+        </section>
+
+        <section id="page3" class="screen">
+            <img src="assets/h2.png" class="top-heart">
+            <p class="inter-text" style="font-size: 20px;">Нуу будь ласкаааааааа (</p>
+            <p class="inter-text" style="font-size: 20px;">Спробуй ще раз</p>
+            <button class="btn-main" onclick="nextPage(2)">Спробувати</button>
+        </section>
+
+        <section id="page4" class="screen">
+            <img src="assets/h1.png" class="top-heart">
+            <h1 class="comfortaa-text">З Днем святого Валентина!</h1>
+
+            <div class="kitty-circle-wrapper">
+                <div class="glow-layer"></div>
+                <div class="main-circle"> <img src="assets/hello_kitty.gif" class="kitty-gif"> </div>
+            </div>
+
+            <p class="inter-text" style="font-size: 16px; margin-bottom: 10px;"></p>
+            <button class="btn-main" onclick="nextPage(5)">Нажміііі &gt;w&lt;</button>
+        </section>
+
+        <section id="page5" class="screen">
+            <h1 class="comfortaa-text">З Днем святого Валентина, Любімкаа!</h1>
+
+            <div class="hearts-row">
+                <img src="assets/h1.png" class="final-heart" alt="heart">
+                <img src="assets/h1.png" class="final-heart" alt="heart">
+                <img src="assets/h1.png" class="final-heart" alt="heart">
+            </div>
+
+            <div class="final-box">
+                <p class="inter-text">Ти кожен мій день робиш особливим. Дякую, коханий, за те що ти у мене є! Люблю
+                    тебе!)</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
